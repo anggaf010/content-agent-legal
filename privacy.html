@@ -32,12 +32,15 @@
 <p>Your history, brand kit and photos are stored on your phone. Only your account data and credits are stored on our servers. We use these service providers (processors):</p>
 <ul>
 <li><strong>Supabase</strong> &mdash; sign-in and storage of your account and credits, hosted on Amazon Web Services. Access is restricted so only your account can read its own record.</li>
-<li><strong>Vercel</strong> &mdash; hosting of our server and website.</li>
+<li><strong>Supabase Edge Functions</strong> &mdash; our server that passes your AI requests on and deletes accounts.</li>
+<li><strong>Vercel</strong> &mdash; hosting of our website.</li>
+<li><strong>RevenueCat</strong> &mdash; checks your purchases and subscriptions (plans and credit packs) for the app. It receives your purchase records and an internal user ID, not your payment card.</li>
+<li><strong>Apple App Store and Google Play</strong> &mdash; take the payment for plans and credit packs. They handle your payment details; we never see them.</li>
 <li><strong>OpenAI</strong> &mdash; text, picture and voice generation (see above).</li>
 <li><strong>Google</strong> &mdash; "Sign in with Google". Google handles your Google password; we never see it.</li>
 <li><strong>Apple</strong> &mdash; "Sign in with Apple". Apple handles your Apple Account password; we never see it.</li>
 </ul>
-<p>This version of Orbit has no in-app purchases and no payment provider is active. If we add paid plans, we will update this policy first.</p>
+<p>Paid plans and credit packs are bought through the Apple App Store or Google Play. We only receive what we need to give you the credits: your plan and the purchase record.</p>
 <p>Data sent between the app and these services is encrypted in transit (HTTPS). Some providers are in, or may transfer data to, the United States. Those transfers rely on the provider's Standard Contractual Clauses and/or the EU&ndash;US Data Privacy Framework.</p>
 <h2>Device permissions</h2>
 <ul>
