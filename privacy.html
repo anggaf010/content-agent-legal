@@ -11,7 +11,7 @@
 <header><a class="brand" href="index.html">Orbit</a><nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: 17 December 2026</p>
+<p class="muted">Effective date: 20 December 2026</p>
 <p>This policy explains what data the Orbit app and this website ("Orbit", "we") collect, why, where it is stored and the choices you have. We do not sell your data, we do not show ads, and we do not track you across other apps or websites.</p>
 <h2 id="who">Who is responsible</h2>
 <p>Orbit is made by MyVoyage, the data controller, East Jakarta City, DKI Jakarta Province, Indonesia 13330. Contact: <a href="mailto:anggafauzan94@gmail.com">anggafauzan94@gmail.com</a>.</p>
@@ -20,23 +20,25 @@
 <tr><th>Data</th><th>Examples</th><th>Why</th></tr>
 <tr><td>Account data</td><td>Your email address and, when you sign in with Google or Apple, the basic details they share (such as your name; with Apple you can hide your email), plus an internal user ID.</td><td>To create your account and sign you in.</td></tr>
 <tr><td>Credits</td><td>Your remaining credits, your plan, and a record of each credit spent or refunded.</td><td>To run the credit system and prevent misuse.</td></tr>
-<tr><td>Device identifier</td><td>A random ID the app creates on your phone (not your advertising ID), sent to our server only when you claim the free starter credits.</td><td>To give the free credits once per device and prevent misuse. It is kept after you delete your account so the gift cannot be claimed again.</td></tr>
+<tr><td>Previous starter-gift identifier</td><td>A random installation ID used by earlier Orbit builds when claiming starter credits, not your advertising ID. New starter-credit claims are paused. Older builds may still send this ID when signing in, but the server no longer grants the gift. The next build will stop sending it.</td><td>To retain a record of earlier claims. This ID did not reliably identify a physical phone after reinstall, so we do not promise a once-per-phone lifetime limit. If you delete your account, the claim marker remains without your account ID.</td></tr>
 <tr><td>What you ask the AI to make</td><td>The topic, brief and text you type, your brand details (name, tone, audience, colors) and product details you enter, and the photos or logos you choose to use for a result.</td><td>To make the content you asked for. See "AI processing" below.</td></tr>
-<tr><td>Your content history</td><td>The results you made (texts, pictures, voice-overs), your brand kit, products and settings.</td><td>To show your history and let you edit and download it. Kept <strong>on your phone only</strong>.</td></tr>
+<tr><td>Your content history</td><td>The results you made (texts, pictures, voice-overs), your brand kit, products and settings.</td><td>To show your history and let you edit and download it. Normally kept on your phone. If you submit a content report, the selected excerpt or compressed image is also stored privately on our server for review.</td></tr>
+<tr><td>Content reports</td><td>Your reason and description, a local result ID, and any excerpt or small image you choose to attach. A report can indicate that an image could not be read.</td><td>To review objectionable output, investigate misuse, and document action taken by our team. You can see your own report; authorized reviewers can see reports for moderation.</td></tr>
+<tr><td>AI request controls</td><td>Your internal account ID, request count, credit operation ID, status and timing, without the prompt or image in these records.</td><td>To limit abuse, recover failed credit charges and operate the service.</td></tr>
 <tr><td>Basic server logs</td><td>Technical request records (time, type of request, errors) kept briefly by our hosting provider.</td><td>To keep the service running and secure.</td></tr>
 </table>
 <p>We do not use analytics or advertising tools and we do not have crash-reporting tools in the app.</p>
 <h2>AI processing</h2>
-<p>When you make something, the app sends your request through our server to <strong>OpenAI</strong>, which writes the text, makes the pictures and creates the voice. The request can contain the text you typed, your brand and product details, and any photo, logo or selfie you chose to use for that result. Our server checks that you are signed in, takes the credits and passes the request on; it does not save your texts, photos or results. OpenAI processes them under its own terms and privacy policy. Under OpenAI's API terms, content sent through the API is not used to train its models by default. AI output can be wrong or unexpected; please check it before you post it.</p>
-<p>Only use photos of people who agreed to it. Your own photo is used only if you add it in your brand kit and agree in the app.</p>
+<p>When you make something, the app sends your request through our server to <strong>OpenAI</strong>, which writes the text, makes the pictures and creates the voice. The request can contain the text you typed, your brand and product details, and any photo, logo or selfie you chose to use for that result. Our server checks that you are signed in, applies safety checks, takes the credits and passes the request on. It does not store the full request or generated result as your history. Safety checks can send text, photos and generated text or images to OpenAI before and after generation. If you submit a content report, the excerpt or small image you choose to attach is stored separately for review. OpenAI processes them under its own terms and privacy policy. Under OpenAI's API terms, content sent through the API is not used to train its models by default. AI output can be wrong or unexpected; please check it before you post it.</p>
+<p>Only use photos of people who agreed to it. A photo of a person may also be used in photo templates when you choose to upload it and confirm you have permission.</p>
 <h2>Where your data is stored and who processes it</h2>
-<p><strong>Your own AI key (optional).</strong> If you choose to use your own API key from OpenAI, Google Gemini, Anthropic (Claude) or ElevenLabs for text, pictures or voice, that part of the app sends your request directly from your phone to the provider you chose. It does not pass through our server, and it does not use your Orbit credits. Your key is stored only on your phone. The provider processes the request under its own terms and privacy policy.</p>
+<p><strong>Your own AI key (optional).</strong> If you choose to use your own API key from OpenAI, Google Gemini or Anthropic (Claude) for supported text or picture features, the generation request goes directly from your phone to the provider you chose and does not use your Orbit credits. Voice generation always uses Orbit credits and its server-side safety checks; own API keys cannot be used for voice. Before generation, and for supported results after generation, the app also sends the relevant text or image to the Orbit moderation function, which uses OpenAI to check safety. Your own API key is not sent to Orbit. Your key is stored only on your phone. The provider processes the request under its own terms and privacy policy.</p>
 
-<p>Your history, brand kit and photos are stored on your phone. Only your account data and credits are stored on our servers. We use these service providers (processors):</p>
+<p>Your history, brand kit and photos are stored on your phone except for evidence you choose to include in a content report. Our servers store your account and credit records, safety request controls, and submitted reports. We use these service providers (processors):</p>
 <ul>
-<li><strong>Supabase</strong> &mdash; sign-in and storage of your account and credits, hosted on Amazon Web Services. Access is restricted so only your account can read its own record.</li>
-<li><strong>Supabase Edge Functions</strong> &mdash; our server that passes your AI requests on and deletes accounts.</li>
-<li><strong>Vercel</strong> &mdash; hosting of our website.</li>
+<li><strong>Supabase</strong> &mdash; sign-in and storage of your account, credits and content reports, hosted on Amazon Web Services. Access to account and credit records is restricted to your account; authorized Orbit reviewers can access submitted content reports.</li>
+<li><strong>Supabase Edge Functions</strong> &mdash; our server that moderates content, passes Orbit AI requests on, enforces credit and safety controls, and deletes accounts.</li>
+<li><strong>GitHub Pages</strong> &mdash; hosting of this public legal website.</li>
 <li><strong>RevenueCat</strong> &mdash; checks your purchases and subscriptions (plans and credit packs) for the app. It receives your purchase records and an internal user ID, not your payment card.</li>
 <li><strong>Apple App Store and Google Play</strong> &mdash; take the payment for plans and credit packs. They handle your payment details; we never see them.</li>
 <li><strong>OpenAI</strong> &mdash; text, picture and voice generation (see above).</li>
@@ -47,18 +49,20 @@
 <p>Data sent between the app and these services is encrypted in transit (HTTPS). Some providers are in, or may transfer data to, the United States. Those transfers rely on the provider's Standard Contractual Clauses and/or the EU&ndash;US Data Privacy Framework.</p>
 <h2>Device permissions</h2>
 <ul>
-<li><strong>Photos (optional).</strong> The app reads only the photos you pick, and asks permission to save finished results to your photo library. It cannot browse your library.</li>
-<li>Orbit does not use your camera, microphone, contacts or location.</li>
+<li><strong>Photos and camera (optional).</strong> You can pick a photo or take one with your camera. The app asks permission before opening the camera and when saving finished results to your photo library.</li>
+<li>Orbit does not use your microphone, contacts or location.</li>
 </ul>
 <h2>Legal bases (EU/EEA and UK users)</h2>
 <ul>
 <li>Contract (Art. 6(1)(b) GDPR): your account, credits and the AI processing you request, to provide the service.</li>
-<li>Consent (Art. 6(1)(a) GDPR): using your own photo in a result. You can remove it from your brand kit at any time.</li>
+<li>Consent (Art. 6(1)(a) GDPR): using a photo of a person in a result. You can remove a brand photo from the brand kit and delete local results in the app.</li>
 <li>Legitimate interest (Art. 6(1)(f) GDPR): basic server logs, to keep the service secure and stable.</li>
 </ul>
 <h2>How long we keep data</h2>
 <ul>
-<li>Account and credits: until you delete your account. The random device ID used for the free credits is kept so the gift cannot be claimed again.</li>
+<li>Account and credits: until you delete your account. A previous starter-gift installation ID may remain without a link to your account after deletion. New starter-credit claims are paused.</li>
+<li>Content reports: unresolved reports remain until reviewed; resolved reports are scheduled for deletion after 180 days. Account deletion removes reports linked to your account.</li>
+<li>AI request rate records: removed after two days. Credit operation records are retained with your account for billing and refund support.</li>
 <li>Content on your phone: until you delete it in the app (Settings &rarr; Delete data), delete your account, or uninstall the app. Signing out alone does not erase it, so it is there again when you sign back in.</li>
 <li>Server logs: kept briefly by our hosting provider, then deleted automatically.</li>
 <li>OpenAI keeps API data for a limited time under its own policy, for safety and abuse monitoring.</li>
@@ -69,7 +73,7 @@
 <p>Depending on where you live (including under the GDPR in the EU/EEA and UK), you can access, correct, delete or export your data, restrict or object to processing, and withdraw consent at any time:</p>
 <ul>
 <li><strong>Access and correct:</strong> your content is on your phone and you can see and edit it in the app.</li>
-<li><strong>Delete:</strong> single results in the app, all content in Settings &rarr; Delete data, or everything in Settings &rarr; Delete account.</li>
+<li><strong>Delete:</strong> single results in the app, all local content in Settings &rarr; Delete data, or your account and linked server reports in Settings &rarr; Delete account. Deleting local data alone does not remove a report already submitted to our team; contact us to request its removal.</li>
 <li><strong>Get a copy of your account data:</strong> email <a href="mailto:anggafauzan94@gmail.com">anggafauzan94@gmail.com</a> from the address you sign in with. We send you a machine-readable copy within 30 days.</li>
 <li><strong>Anything else:</strong> email us.</li>
 </ul>
